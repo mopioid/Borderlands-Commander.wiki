@@ -8,14 +8,14 @@ Custom console commands are added to Commander via `Options > Mods > Commander >
 
 1. Ensure the game is not currently running.
 
-2. [Install Borderlands Commander]() if you have not already.
+2. [Install Borderlands Commander](https://github.com/mopioid/Borderlands-Commander/wiki/Installation) if you have not already.
 
 3. [Download apple1417's UserFeedback library.](https://bl-sdk.github.io/mods/UserFeedback/)
 
 4. Locate the `UserFeedback` folder inside `UserFeedback.zip`.
 <img src="https://i.imgur.com/i0f2xXb.png" alt="UserFeedback.zip" width="640" />
 
-5. Copy the `UserFeedback` folder to your Mods folder (next to the Commander folder, as per Commander's [installation instructions]()).
+5. Copy the `UserFeedback` folder to your Mods folder (next to the Commander folder, as per Commander's installation instructions).
 <img src="https://i.imgur.com/ubwVzCS.png" alt="Mods Folder" width="640" />
 
 6. You're done! Launch the game, and navigate to `Options > Mods > Commander > Custom Commands` to ensure the configurator is working.
