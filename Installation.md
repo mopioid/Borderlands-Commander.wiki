@@ -2,7 +2,8 @@
 
 1. [Install/update UnrealEngine PythonSDK](https://bl-sdk.github.io/) if you have not already. *Note that your Mod Menu must version 2.3 or later;* check Mods > General from the main menu.
 
-2. Download the [latest release of Borderlands Commander](https://github.com/mopioid/Borderlands-Commander/releases).
+2. Download `BorderlandsCommander.zip` for the [latest release of Borderlands Commander](https://github.com/mopioid/Borderlands-Commander/releases).
+<img src="https://i.imgur.com/XEZ6d3A.png" alt="BorderlandsCommander.zip Download" width="640" />
 
 3. Locate the `Commander` folder in `BorderlandsCommander.zip`.
 <img src="https://i.imgur.com/YynJBJT.png" alt="Commander Folder" width="640" />
