@@ -43,6 +43,8 @@ Custom console commands are added to Commander via `Options > Mods > Commander >
 
 ### What can I put in custom commands?
 
+Start by joining the [Discord Server](https://discord.gg/54DE8uXvHE) to see commands that others have created!
+
 When adding custom console commands, Borderlands Commander allows you to use effectively anything you would type into the "normal" console. This includes, but is not limited to:
 
 * Commands beginning with `set`
