@@ -55,8 +55,7 @@ When adding custom console commands, Borderlands Commander allows you to use eff
 
 Borderlands Commander allows you to enter Python code to run via custom console commands by prefixing it with `py` just as you would in the regular console.
 
-Note that the environment in which your Python code runs has a specific configuration:
-* All members of the `unrealsdk` module have already been imported (literally: `from unrealsdk import *`).
-* The `math`, `random`, `datetime`, and `re` modules have already been imported (literally: `import math, random, datetime, re`).
+Note that the environment in which your Python code runs is the same one as the actual in-came console (i.e. globals defined via `py` in the console are accessible in Commander's custom commands, and vice-versa). For convenience, Commander adds a few items to the console namespace:
+* All members of the `unrealsdk` module are imported (literally: `from unrealsdk import *`).
 * The convenience function `PC()` is provided. When invoked, it returns the local player's `WillowPlayerController` (literally: `GetEngine().GamePlayers[0].Actor`).
 * The convenience function `Popup(str)` is provided. When invoked, it displays a popup in-game with the provided string.
